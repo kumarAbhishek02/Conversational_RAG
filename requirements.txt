@@ -1,0 +1,14 @@
+streamlit
+langchain_groq
+langchain_community
+langchain
+langchain_core
+langchain_text_splitters
+langchain_huggingface
+chromadb
+sentence_transformers
+pypdf
+bs4
+pymupdf
+python_dotenv
+langchain_chroma
